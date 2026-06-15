@@ -1,4 +1,4 @@
-# Análiisis de Rendimiento Académico y Deserción
+# Análisis de Rendimiento Académico y Deserción
 
 ## ಄ Descripción del Proyecto
 Este proyecto consiste en el desarrollo de un modelo analítico y un tablero de control desarrollado en **Power BI** para evaluar el rendimiento académico, la aprobación y los patrones de deserción de los estudiantes. El análisis se centra específicamente en una asignatura crítica del **primer cuatrimestre en una carrera de la Facultad de Ciencias Económicas de Mar del Plata**, con el objetivo de identificar el impacto de las franjas horarias en el éxito estudiantil.
